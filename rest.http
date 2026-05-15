@@ -1,0 +1,29 @@
+### Get  request
+GET  http://localhost:8000?id=8&fname=gg
+
+
+### POst  request
+Post  http://localhost:8000
+Content-type: application/json
+
+
+{
+"id":"5",
+"name":"brazes",
+"lName": "Gurs"
+}
+
+
+### delete
+DELETE   http://localhost:8000/3
+Content-type: application/json
+
+
+{
+"id":"5",
+"name":"brazes",
+"lName": "Gurs"
+}
+
+### PUT method
+PUT http://localhost:8000
