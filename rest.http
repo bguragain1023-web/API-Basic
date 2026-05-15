@@ -1,9 +1,12 @@
+@urlEP = http://localhost:8000/api/v1/users
+
 ### Get  request
-GET  http://localhost:8000?id=8&fname=gg
+
+GET  {{urlEP}}?id=8&fname=gg
 
 
 ### POst  request
-Post  http://localhost:8000
+Post  {{urlEP}}
 Content-type: application/json
 
 
@@ -13,9 +16,11 @@ Content-type: application/json
 "lName": "Gurs"
 }
 
+# curl -X POST "http://localhost:8000" -H "Content-type: application/json" -d '{"id":"5","name":"brazes", "lName": "Gurs" }'
+
 
 ### delete
-DELETE   http://localhost:8000/3
+DELETE   {{urlEP}}/3
 Content-type: application/json
 
 
